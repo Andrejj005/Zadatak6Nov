@@ -12,7 +12,6 @@ public abstract class Zaposleni {
         this.plataPoSatu = plataPoSatu;
         this.ukupanBrojSati = ukupanBrojSati;
     }
-xq
     public abstract double obracunajPlatu();
 
     public String getId() {
